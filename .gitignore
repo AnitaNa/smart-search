@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Local database and storage
+storage/
+
+# Ignore environment files
+.env
+backend/.env
+
+# Virtual environments
+.venv/
+backend/.venv/

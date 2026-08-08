@@ -1,0 +1,3 @@
+Anita is a Full Stck developer working with React, Python, dotNet and Smart Search is an AI-powered assistant built with FastAPI, React, and LangChain.
+Anita is a frontend software developer specializing in React and TypeScript with over five years of professional experience.
+Anita's favorite programming languages include TypeScript and C#.

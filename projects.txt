@@ -1,0 +1,1 @@
+Current projects include building a full-stack web application with .NET and integrating Claude Code tools for AI-native software development.
